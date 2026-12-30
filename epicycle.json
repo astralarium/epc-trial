@@ -1,0 +1,6 @@
+{
+  "minimum_version": "v0.2.0rc2",
+  "check": {
+    "task": "npm test"
+  }
+}
