@@ -1,0 +1,10 @@
+{
+  "name": "trip-time",
+  "version": "0.1.0",
+  "description": "Formats and adds up travel times",
+  "type": "module",
+  "bin": { "trip-time": "src/cli.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
