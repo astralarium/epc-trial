@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { format, total } from "./duration.js";
+import { format, totalMinutes } from "./duration.js";
 
 const legs = process.argv.slice(2);
 if (legs.length === 0) {
@@ -7,7 +7,7 @@ if (legs.length === 0) {
   process.exit(2);
 }
 try {
-  console.log(format(total(legs)));
+  console.log(format(totalMinutes(legs)));
 } catch (error) {
   console.error(`trip-time: ${error.message}`);
   process.exit(1);
