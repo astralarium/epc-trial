@@ -13,6 +13,6 @@ export function format(minutes) {
   return `${Math.floor(minutes / 60)}h${minutes % 60}m`;
 }
 
-export function total(texts) {
+export function totalMinutes(texts) {
   return texts.reduce((sum, text) => sum + parse(text), 0);
 }
